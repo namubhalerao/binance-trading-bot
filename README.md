@@ -1,16 +1,36 @@
-# Binance Futures Trading Bot
+\# Binance Futures Trading Bot
 
-This project is a simple Python trading bot created for an internship task.
 
-Features:
-- Connects to Binance Futures Testnet
-- Places a simple market order
-- Uses Binance API key authentication
 
-Technologies Used:
-- Python
-- Binance API
-- Requests Library
+Python CLI trading bot for Binance Futures Testnet.
 
-Author:
-Namrata Bhalerao
+
+
+Features
+
+\- Market Orders
+
+\- Limit Orders
+
+\- BUY / SELL support
+
+\- Logging system
+
+
+
+Setup
+
+pip install -r requirements.txt
+
+
+
+Run Market Order
+
+python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.01
+
+
+
+Run Limit Order
+
+python cli.py --symbol BTCUSDT --side BUY --type LIMIT --quantity 0.01 --price 60000
+
